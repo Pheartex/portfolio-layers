@@ -1,0 +1,5 @@
+node_modules/
+yayin/
+__pycache__/
+# Reads the private game sources, so it stays local
+araclar/katman/

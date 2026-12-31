@@ -1,0 +1,16 @@
+{
+  "name": "portfolyo-v3",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geologica": "^6.0.2",
+    "three": "^0.188.0",
+    "vite": "^8.4.6"
+  }
+}

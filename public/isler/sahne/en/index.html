@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en" data-kok="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ahmet Ertürk | Games and 3D web</title>
+<meta name="description" content="Projects by Ahmet Ertürk, a computer engineering student building games in Unity and 3D websites in three.js.">
+<meta name="theme-color" content="#0d1014">
+<link rel="icon" href="../simge.svg" type="image/svg+xml">
+<link  rel="alternate" hreflang="tr" href="../">
+<link  rel="alternate" hreflang="en" href="./">
+<!-- 3D düzeni ilk boyamadan önce seçilir ki sayfa kaymasın; koşullar tutmazsa sade düzen kalır (bkz. src/main.js) -->
+<script>matchMedia('(prefers-reduced-motion:reduce)').matches||navigator.connection&&navigator.connection.saveData||!('DecompressionStream'in window&&'WebGL2RenderingContext'in window)||document.documentElement.classList.add('ucus')</script>
+<link rel="preload" href="../assets/recursive-C9p-vnpo.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="../assets/main-BTG_NgcX.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-BLjmFEcZ.css">
+</head>
+<body>
+
+<a class="atla" href="#projeler">Skip to projects</a>
+
+<header class="giris" id="giris" data-sahne="giris">
+  <div class="manzara"><picture>
+    <source media="(max-aspect-ratio: 4/5)" srcset="../gorseller/sahil-dar.webp" width="1080" height="1760">
+    <img src="../gorseller/sahil-genis.webp" width="2400" height="1350" alt="Night model of the Bosphorus coast from Ortaköy to Bebek: the bridge, buildings and the lit coast road" fetchpriority="high">
+  </picture></div>
+  <ul class="notlar" data-not="giris" aria-hidden="true">
+    <li><span>Contour lines, every 5 metres</span></li>
+    <li><span>Buildings raised from map footprints</span></li>
+    <li><span>100-metre grid on the water</span></li>
+  </ul>
+  <div class="on"><div class="yuz" data-kes>
+    <nav class="ust" aria-label="Page">
+      <a href="#projeler">Projects</a><a href="#hakkimda">About</a><a href="#iletisim">Contact</a><a class="dil" href="../" lang="tr" hreflang="tr">Türkçe</a>
+    </nav>
+    <div class="kunye">
+      <h1>Ahmet Ertürk</h1>
+      <p class="konum">Computer engineering student building games in Unity and 3D websites in three.js.</p>
+      <p class="durum">Looking for a compulsory internship in summer 2027.</p>
+      <p class="eylem"><a class="dugme" href="#projeler">See my projects</a><a class="dugme ikinci" href="../cv/Ahmet-Erturk-CV-EN.pdf" download>Download CV</a></p>
+    </div>
+  </div></div>
+</header>
+
+<main>
+<div id="projeler" class="projeler">
+
+<article class="proje durakli" id="son-dilim" data-durak="Son Dilim">
+  <div class="pencere" data-sahne="pasta">
+    
+    <ul class="notlar" data-not="pasta" aria-hidden="true"><li><span>The strawberry has to stay on this piece</span></li><li><span>The cut face is closed again after every cut</span></li><li><span>Body and icing are separate meshes, split by the same plane</span></li></ul>
+    <div class="ad"><div class="yuz" data-kes>
+      <h2 lang="tr">Son Dilim</h2>
+      <p>Mobile game, called Last Slice in English</p>
+    </div></div>
+  </div>
+  <div class="pano">
+    <div class="gorsel"><div class="ekranlar"><img src="../gorseller/son-dilim-en-1.webp" width="560" height="896" loading="lazy" decoding="async" alt="A strawberry and ants on the cake while a cut is being drawn"><img src="../gorseller/son-dilim-en-2.webp" width="560" height="896" loading="lazy" decoding="async" alt="The cut slice breaks away with the ants on it"><img src="../gorseller/son-dilim-en-3.webp" width="560" height="896" loading="lazy" decoding="async" alt="The cake is smaller and the strawberry is safe"></div></div>
+    <div class="anlat">
+      <p class="ozet">Slice the cake to protect a strawberry from insects. It has 45 levels and runs on Android and in the browser.</p>
+      <p class="eylem"><a class="dugme" href="https://pheartex.itch.io/son-dilim-deneme-73" target="_blank" rel="noopener">Play in the browser</a></p>
+      <ul class="teknik"><li>The game rules live in a C# layer that doesn’t depend on Unity. They can be tested without opening the game, and there are over 150 automated tests.</li><li>The 3D cake model is rebuilt in code every frame from the cuts.</li><li>I measure the difficulty with hundreds of games played by bots of different skill levels.</li></ul>
+      <p class="bilgi">Unity 6, C#, Blender. Since December 2026</p>
+    </div>
+  </div>
+</article>
+
+<article class="proje durakli" id="istanbul-racer" data-durak="İstanbul Racer">
+  <div class="pencere" data-sahne="araba">
+    
+    <ul class="notlar" data-not="araba" aria-hidden="true"><li><span>Lodos, 4.5 metres</span></li><li><span>Wheels are separate models, turning with the speed</span></li><li><span>Every tick along the road is 10 metres</span></li></ul>
+    <div class="ad"><div class="yuz" data-kes>
+      <h2 lang="tr">İstanbul Racer</h2>
+      <p>Open-world racing game</p>
+    </div></div>
+  </div>
+  <div class="pano ters">
+    <div class="gorsel"><div class="kareler"><img src="../gorseller/istanbul-racer.webp" width="1280" height="720" loading="lazy" decoding="async" alt="The game’s garage: a green sports car in front of the lit Bosphorus bridge at night"><img src="../gorseller/istanbul-racer-2.webp" width="720" height="405" loading="lazy" decoding="async" alt="Ortaköy from above in the game: tiled roofs, the mosque and the bridge"><img src="../gorseller/istanbul-racer-3.webp" width="720" height="405" loading="lazy" decoding="async" alt="Bebek bay in the game: boats, the shore and houses on the hillside"></div></div>
+    <div class="anlat">
+      <p class="ozet">Set on 5.25 km of the coast between Ortaköy and Bebek, with 10 cars, free roam, timed routes and one-on-one duels.</p>
+      
+      <ul class="teknik"><li>Roads and buildings are generated from OpenStreetMap, the terrain from Copernicus elevation data. The city on this page uses the same data.</li><li>A self-driving test bot covers the coast in both directions without a crash; the game averages 126 FPS at 1080p.</li><li>Every time the driving changes, hundreds of measurements are compared with the previous version.</li></ul>
+      <p class="bilgi">Unity 6, C#, Python, Blender. Since December 2026</p>
+    </div>
+  </div>
+</article>
+
+<article class="proje durakli" id="hadal" data-durak="HADAL">
+  <div class="pencere" data-sahne="derin">
+    
+    <ul class="notlar" data-not="derin" aria-hidden="true"><li><span>The lander, HADAL’s own model</span></li><li><span>Depth contours, every 2 metres</span></li><li><span>Rock wall from a noise function</span></li><li><span>Glass sphere with other weather inside</span></li></ul>
+    <div class="ad"><div class="yuz" data-kes>
+      <h2>HADAL</h2>
+      <p>A website that sinks to the sea floor</p>
+    </div></div>
+  </div>
+  <div class="pano">
+    <div class="gorsel"><div class="kareler"><img src="../gorseller/hadal.webp" width="1280" height="720" loading="lazy" decoding="async" alt="The lander on its crane, about to go into the sea between concrete letters"><img src="../gorseller/hadal-2.webp" width="720" height="405" loading="lazy" decoding="async" alt="A whale fall on the sea floor: the lander passes between the ribs"><img src="../gorseller/hadal-3.webp" width="720" height="405" loading="lazy" decoding="async" alt="A glass sphere hanging in the dark, with a rough sea and a lighthouse inside"></div></div>
+    <div class="anlat">
+      <p class="ozet">A real-time site that sinks from the surface to 10,935 metres as you scroll, with a foam cup you drew on tied to the outside.</p>
+      <p class="eylem"><a class="dugme" href="../../hadal/" target="_blank" rel="noopener">Open the site</a></p>
+      <ul class="teknik"><li>All 3D models are generated in Blender with Python. Textures are computed on the graphics card at start-up, so no image files are downloaded.</li><li>Light absorption, haze and shadow come from one water model that every material shares.</li><li>Quality adjusts itself to the measured frame time. On an RTX 4060 at 1440×810, 95% of frames take under 5.3 milliseconds.</li></ul>
+      <p class="bilgi">three.js, GLSL, Blender. December 2026</p>
+    </div>
+  </div>
+</article>
+
+<article class="proje durakli" id="isin-izleyici" data-durak="Ray Tracer">
+  <div class="pencere" data-sahne="isin">
+    <div class="etiketler" data-etiket="isin" aria-hidden="true"><span>Samples per pixel: <b>1</b></span></div>
+    <ul class="notlar" data-not="isin" aria-hidden="true"><li><span>Rays start here</span></li><li><span>Mirror: leaves at the angle it came in</span></li><li><span>Glass: refractive index 1.5</span></li><li><span>Matte: off in a random direction</span></li><li><span>Light source: matte surfaces check this too</span></li></ul>
+    <div class="ad"><div class="yuz" data-kes>
+      <h2>Ray Tracer</h2>
+      <p>Making images in C, without libraries</p>
+    </div></div>
+  </div>
+  <div class="pano ters">
+    <div class="gorsel"><div class="kareler"><img src="../gorseller/isin-sarnic.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Cistern: arched columns in water with a glass sphere in the middle"><img src="../gorseller/isin-domino.webp" width="720" height="405" loading="lazy" decoding="async" alt="Domino: a spiral of coloured tiles frozen as it falls"><img src="../gorseller/isin-kapadokya.webp" width="720" height="405" loading="lazy" decoding="async" alt="Cappadocia: rock towers and balloons by a lake"></div></div>
+    <div class="anlat">
+      <p class="ozet">A program that follows light ray by ray and turns it into an image. Everything from intersection tests to the random number generator is written from scratch.</p>
+      <p class="eylem"><a class="dugme" href="../../isin/en/" target="_blank" rel="noopener">Open the site</a></p>
+      <ul class="teknik"><li>The bounding box tree makes a scene of 61,440 triangles 3,159 times faster without changing a single pixel.</li><li>The image comes out byte for byte the same, whatever the thread count and even after an interruption.</li><li>21 test programs run 3,390 checks.</li></ul>
+      <p class="bilgi">C17, OpenMP. December 2026</p>
+    </div>
+  </div>
+</article>
+
+<article class="proje durakli" id="borsa-veri-hatti" data-durak="Data Pipeline">
+  <div class="pencere" data-sahne="veri">
+    <div class="etiketler" data-etiket="veri" aria-hidden="true"><span>Download</span><span>Repair</span><span>Test engine</span><span>Validation</span><span>Automation</span></div>
+    <ul class="notlar" data-not="veri" aria-hidden="true"><li><span>Data flows from tower to tower</span></li><li><span>Every window is a cell</span></li></ul>
+    <div class="ad"><div class="yuz" data-kes>
+      <h2>Stock Data Pipeline</h2>
+      <p>Data and automation</p>
+    </div></div>
+  </div>
+  <div class="pano">
+    <div class="gorsel"><ol class="hat"><li><strong>Download</strong><span>Daily data for over 600 stocks, in parallel</span></li><li><strong>Repair</strong><span>Finds and corrects faulty price jumps</span></li><li><strong>Test engine</strong><span>Includes commission, slippage and daily price limits</span></li><li><strong>Validation</strong><span>Separate periods and a locked final test</span></li><li><strong>Automation</strong><span>Daily scan and paper portfolio tracking</span></li></ol></div>
+    <div class="anlat">
+      <p class="ozet">A Python system that downloads daily stock data, repairs it and tests ideas on it under realistic conditions.</p>
+      
+      <ul class="teknik"><li>Every run is recorded and reported automatically, so results can be compared later.</li><li>I only describe the architecture here. The strategy and results are not on this page.</li></ul>
+      <p class="bilgi">Python, pandas, NumPy. May – November 2026</p>
+    </div>
+  </div>
+</article>
+
+<section class="duz" id="diger" data-durak="Other projects">
+  <h2>Other projects</h2>
+  <div class="ikili">
+    <article>
+      <figure><img src="../gorseller/netlik.webp" width="960" height="600" loading="lazy" decoding="async" alt="Netlik’s analysis screen in Turkish: topics as bars, sorted by how many questions they cost"><figcaption>Analysis screen with sample data</figcaption></figure>
+      <h3>Netlik</h3>
+      <p>A Python tool that extracts over 25,000 questions and answers from PDFs, and a Windows app for solving them with analysis by topic.</p>
+      <p class="bilgi">Python, TypeScript, React, Electron. November 2026</p>
+    </article>
+    <article>
+      <figure><img src="../gorseller/mini-otel.webp" width="960" height="600" loading="lazy" decoding="async" alt="Mini Hotel’s search screen in Turkish: rooms free on the chosen dates and their prices"><figcaption>Room search screen with sample data</figcaption></figure>
+      <h3>Mini Hotel</h3>
+      <p>A booking app that blocks overlapping dates and too many guests in a room. Python course project; 12 unit tests check the rules.</p>
+      <p class="bilgi">Python, Tkinter. December 2026</p>
+    </article>
+  </div>
+</section>
+</div>
+
+<section class="duz" id="hakkimda" data-durak="About">
+  <h2>About</h2>
+  <div class="hakkinda">
+    <div>
+      <p class="ozet">I’m a second-year computer engineering student at Marmara University.</p>
+      <p class="metin">I enjoy working on games and 3D, and I also build Python tools that process data. The ideas, scope and testing are mine; the code is AI-assisted (Claude Code).</p>
+      <p class="metin">The drawing under this page is not a picture: the same city is drawn at the same moment by a second shader. The slicing comes from Son Dilim.</p>
+    </div>
+    <dl class="beceri">
+      <div><dt>Programming</dt><dd>Python, C, Java, JavaScript, HTML, CSS; C# and TypeScript in projects</dd></div>
+      <div><dt>Games and 3D</dt><dd>Unity 6, Blender, three.js, GLSL</dd></div>
+      <div><dt>Tools</dt><dd>Git, React, Electron, pandas, NumPy, Claude Code</dd></div>
+      <div><dt>Languages</dt><dd>Turkish (native), English (B1)</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="son" id="iletisim" data-durak="Contact" data-sahne="gun">
+  <ul class="notlar" data-not="gun" aria-hidden="true"><li><span>The strawberry from Son Dilim</span></li><li><span>Lodos from İstanbul Racer</span></li><li><span>The lander from HADAL</span></li><li><span>The last slice</span></li><li><span>The sphere from the ray tracer</span></li></ul>
+  <div class="son-ic"><div class="yuz" data-kes>
+    <h2>Contact</h2>
+    <p class="eposta sec"><a href="mailto:erturkahmet936@gmail.com">erturkahmet936@gmail.com</a></p>
+    <ul class="baglantilar">
+      <li><a href="../cv/Ahmet-Erturk-CV-EN.pdf" download>CV (English, PDF)</a></li>
+      <li><a href="../cv/Ahmet-Erturk-CV.pdf" download>CV (Turkish, PDF)</a></li>
+      <li data-baglanti="github" hidden><a rel="me">GitHub</a></li>
+      <li data-baglanti="linkedin" hidden><a rel="me">LinkedIn</a></li>
+    </ul>
+  </div></div>
+</section>
+</main>
+
+<div class="kes-kutu">
+  <p class="ipucu">Draw a line to slice it</p>
+  <button class="kes-dugme" type="button" data-kes-yazi="Slice the scene" data-onar-yazi="Put it back">Slice the scene</button>
+</div>
+
+<footer>
+  <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL). Terrain: Copernicus DEM GLO-30, © DLR and Airbus, ESA. Typeface: Recursive (SIL OFL).</p>
+</footer>
+</body>
+</html>
